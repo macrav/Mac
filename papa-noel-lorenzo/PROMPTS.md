@@ -30,7 +30,7 @@ Diálogo:
 ## Toma 3 (15-22 s): familia
 Acción: expresión emocionada y tierna, ojos brillantes, gesto de abrazo con ambas manos.
 Diálogo:
-«Tus padres y toda la familia te quiere con todo su corazón y está muy orgulloso de ti.»
+«Tus padres y toda la familia te quieren con todo su corazón y están muy orgullosos de ti.»
 
 ## Toma 4 (22-30 s): despedida
 Acción: abre los brazos como un abrazo, ríe, y termina sonriendo y saludando con la mano a cámara, manteniendo la sonrisa los últimos 2 s.
@@ -45,4 +45,3 @@ Diálogo:
 - Pide cada toma un poco más larga (9 s) y recorta: los modelos suelen estropear el último segundo.
 - Genera 2-3 variantes por toma y quédate con la mejor.
 - Si el modelo mete subtítulos o texto, añade: `no subtitles, no text, no watermark, no logos`.
-- Nota: el guion se ha respetado literalmente («te quiere», «está muy orgulloso»). Gramaticalmente sería «te quieren» / «están muy orgullosos»; cámbialo si prefieres.
